@@ -7,18 +7,6 @@ Kamran Hussain
 Abighel Griza
 
 
-## Abstract
-A project repository including ALL the team elements mentioned above. 
-
-
-
-
-### Brief 
-You have been approached by a client who would like you to develop a digital artefact to promote their products/services (your choice what that will be). In this initial phase of production, you are asked to propose your idea and design the digital artefact. The client is flexible in the digital media format output that your digital artefact will be published in, as long as it’s utilising interactive media and you can convince them with your proposal.
-
-
-
-
 ## Artefact brainstorming Ideas:
 Smartphone app
 Website
@@ -33,7 +21,7 @@ Website that is formal at first glance but once you begin to look deeper you can
 
 
 ## Website type:
-Artistic webpage, Graffiti with the game overlay in the center
+Artistic webpage, Graffiti with the game overlay in the centre
 Modern simplistic/chic site, simple colour schemes and fluid UI 
 Specialized website , more data points and facts about the product.
 Strictly functional website, only includes what is needed and clearly portrays information.
