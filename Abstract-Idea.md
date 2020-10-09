@@ -56,7 +56,7 @@ Website Prototype One
 
 # Website Prototype Two
 
-# ## Final Idea: Website with embedded game
+# Final Idea: Website with embedded game
 
 The artefact:		Gaming smartphone website 
 
