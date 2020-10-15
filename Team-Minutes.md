@@ -14,10 +14,8 @@ All Team Minutes uploaded to this page.
 ## Meeting Team Items
 
 Topic 1
-Creating the GitHub pages
-
-Topic 2
-Setting up Trello and make sure everyone knows how it works
+1. Creating the GitHub pages
+1. Setting up Trello and make sure everyone knows how it works
 
 Topic 3
 Plan what next weeks objective and meeting.
