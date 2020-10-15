@@ -5,11 +5,11 @@
 
 Date & Time: 09/10/20 14:00
 Participants: 
-Abighel Griza
-Akul Purohit
-Benjamin North
-Kamran Hussain
-Nikhil Lukha
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
  
 ### Meeting Items
 Item
