@@ -45,19 +45,19 @@ Any Other Business (AOB)
 ## Meeting Team Items
 
 Topic 1
-1. 
+1. ....
 
 
 Topic 3
-1. 
+1. ....
  
 
-* Item 1:
+* Item 1:....
 
-* Item 2: 
+* Item 2: ....
 
 
 Any Other Business (AOB)
-
+....
 ***
 
