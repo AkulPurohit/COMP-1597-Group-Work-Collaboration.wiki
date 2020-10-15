@@ -21,9 +21,9 @@ Topic 3
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
  
 
-* Item 1:
+### Item 1:
 
-* Item 2: 
+### Item 2: 
 
 
 Any Other Business (AOB)
@@ -52,9 +52,9 @@ Topic 3
 1. ....
  
 
-* Item 1:....
+### Item 1:....
 
-* Item 2: ....
+### Item 2: ....
 
 
 Any Other Business (AOB)
