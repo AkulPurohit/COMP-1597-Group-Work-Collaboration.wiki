@@ -18,12 +18,13 @@ Topic 1
 1. Setting up Trello and make sure everyone knows how it works
 
 Topic 3
-Plan what next weeks objective and meeting.
+1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
  
-Item 1:
 
-
-Item 2: 
+* Item 1:
+** n/a
+* Item 2: 
+** n/a
 
 Any Other Business (AOB)
 
