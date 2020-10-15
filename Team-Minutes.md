@@ -22,9 +22,9 @@ Topic 3
  
 
 * Item 1:
-** n/a
+
 * Item 2: 
-** n/a
+
 
 Any Other Business (AOB)
 
