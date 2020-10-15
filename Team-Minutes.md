@@ -1,9 +1,9 @@
 # Team Minutes.
 All Team Minutes uploaded to this page.
 
-# Meeting Minutes
 
-Date & Time: 09/10/20 14:00
+
+# Date & Time: 09/10/20 14:00
 ## Participants: 
 > Abighel Griza
 > Akul Purohit
