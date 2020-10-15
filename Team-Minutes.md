@@ -34,7 +34,7 @@ Any Other Business (AOB)
 
 
 ***
-# Date & Time: 09/10/20 14:00
+# Date & Time: 016/10/20 14:00
 ### Participants:
 > Abighel Griza
 > Akul Purohit
@@ -46,7 +46,7 @@ Any Other Business (AOB)
 
 Topic 1
 1. 
-1. 
+
 
 Topic 3
 1. 
