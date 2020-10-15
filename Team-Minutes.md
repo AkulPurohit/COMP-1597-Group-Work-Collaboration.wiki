@@ -4,7 +4,9 @@ All Team Minutes uploaded to this page.
 
 
 # Date & Time: 09/10/20 14:00
-## Participants: 
+## Participants:
+***
+ 
 > Abighel Griza
 > Akul Purohit
 > Benjamin North
@@ -38,3 +40,13 @@ Topic A
 Item 3: Topic B
 4.
 Any Other Business (AOB)
+
+***
+
+***
+
+***
+
+***
+
+***
