@@ -45,11 +45,14 @@ Topic 3
 ## Meeting Team Items
 
 Topic 1
-1. ....
+1. Finalise Trello Set up, Put in tasks and plan next meetings.
 
+
+Topic 2
+1. Confirm Game and website ideas further
 
 Topic 3
-1. ....
+1. Go over Our tasks and roles
  
 
 ### Item 1:....
@@ -58,6 +61,8 @@ Topic 3
 
 
 #### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+
 ....
 ***
 
