@@ -66,3 +66,32 @@ Let whole team know what we need to do or what they missed.
 ....
 ***
 
+***
+# Date & Time: 23/10/20 14:00
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Create and fill out a requirements page
+
+
+Topic 3
+1. update Trello and git hub accordingly
+ 
+
+### Item 1: Further finalise the website/game design and layout
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+....
+***
+
+
