@@ -94,7 +94,7 @@ Topic 3
 ....
 ***
 ***
-# Date & Time: 016/10/20 14:00
+# Date & Time: 13/11/20 14:00
 ### Participants:
 > Abighel Griza
 > Akul Purohit
@@ -105,12 +105,12 @@ Topic 3
 ## Meeting Team Items
 
 Topic 1
-1. ....
+1.Finalise Design layout of website and game type.
 
 
-Topic 3
-1. ....
- 
+Topic 2
+1. Create smartphone artwork and website background designs
+
 
 ### Item 1:....
 
