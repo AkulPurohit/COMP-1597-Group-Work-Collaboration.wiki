@@ -1,4 +1,6 @@
 ## Key:
+Priority (MoSCoW)
+
 Must haves(M): top priority requirements
 
 Should haves(S): highly desirable 
@@ -8,8 +10,6 @@ Could haves(C): if time allows
 Won’t haves (W): not today
 
 Functional Requirements
-
-Priority (MoSCoW)
 
 # Functional Requirements
 
