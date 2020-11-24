@@ -1,1 +1,0 @@
-# Legal, Ethical, Social and Professional (LESP) issues
