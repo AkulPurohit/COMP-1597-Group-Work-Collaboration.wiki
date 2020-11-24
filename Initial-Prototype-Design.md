@@ -16,4 +16,4 @@ https://drive.google.com/file/d/1ozzXH4OOhaaWSKvBM9fuA3MJ9_-2fiOK/view?usp=shari
 
 # High Fidelity prototype
 
-
+![SignUpPage](https://drive.google.com/file/d/1ozzXH4OOhaaWSKvBM9fuA3MJ9_-2fiOK/view?usp=sharing)
