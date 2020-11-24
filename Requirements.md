@@ -9,8 +9,6 @@ Could haves(C): if time allows
 
 Won’t haves (W): not today
 
-Functional Requirements
-
 # Functional Requirements
 
 ## User Function
