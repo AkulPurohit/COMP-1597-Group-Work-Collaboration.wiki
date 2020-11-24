@@ -13,65 +13,65 @@ Won’t haves (W): not today
 
 ## User Function
  
-1.  The user should be able to locate and open the game tab.
+1.  The user should be able to locate and open the game tab. -
 M
-2.    User should be able to click through multiple web pages about the product
+2.    User should be able to click through multiple web pages about the product -
 M
-3.The user should be able to load and play the game.
+3.The user should be able to load and play the game. -
  M
-4. Users should be able to save their login details for quick sign in. 
+4. Users should be able to save their login details for quick sign in. -
  C
-5. The user should be able to see a slideshow of the device.
+5. The user should be able to see a slideshow of the device. -
  S
 
 
 ## Process
 
-1.User can log into the website to see more information
+1.User can log into the website to see more information -
 C
-2.The information will be stored in a database 
+2.The information will be stored in a database -
  W
-3. Database should have a table for user accounts
+3. Database should have a table for user accounts -
  W
-4. User accounts table should have username and password columns
+4. User accounts table should have username and password columns -
  W
  
  
 ## Security
  
-1.Encryption to prevent attacks
+1.Encryption to prevent attacks -
 W
-2. Authentication
+2. Authentication -
 C
-3.Payment protection
+3.Payment protection -
  W
-4. Specific password requirements
+4. Specific password requirements -
  S
- 5. Anti bot test
+ 5. Anti bot test -
 W
 
 ## User Interface
  
-1. Hotbar 
+1. Hotbar -
  M
-2. Logo which sends you to the home screen when clicked
+2. Logo which sends you to the home screen when clicked -
  S
-3. Link that takes the user to the embedded website game
+3. Link that takes the user to the embedded website game -
  M
-4. Payment protection screen
+4. Payment protection screen -
  W
-5. Arrows which allow you to cycle through images of the phone
+5. Arrows which allow you to cycle through images of the phone -
  S
 
 ## External Interface
  
-1. Needs to work with existing screens
+1. Needs to work with existing screens -
  M
-2. Should be mobile phone friendly
+2. Should be mobile phone friendly -
  M
-3. Embed game can work with keyboard or controller , Game keys can be re-bined
+3. Embed game can work with keyboard or controller , Game keys can be re-bined -
  C
-4. Needs to read/output data from/to external source (into a excel sheet ect)
+4. Needs to read/output data from/to external source (into a excel sheet ect) -
  C
  
 # Non-Functional Requirements
@@ -79,39 +79,39 @@ W
 
 ## Performance
  
-1 Website should flow through the use of simple animations
+1 Website should flow through the use of simple animations -
 S
-2. Websites will only have the necessary functions and so quick refresh rate/load times.
+2. Websites will only have the necessary functions and so quick refresh rate/load times. -
  S
-3. Game will not be too complex to allow for all devices to be able to play it
+3. Game will not be too complex to allow for all devices to be able to play it -
  M
-4. After completing the game the user will get a product discount code
+4. After completing the game the user will get a product discount code -
  M
-5. Website should be easy to use and fit the purpose
+5. Website should be easy to use and fit the purpose -
  M
 
 ## Design
  
-1. Peel off in the corner which strips off the website into a game screen
+1. Peel off in the corner which strips off the website into a game screen -
 S
-2. Have a Slideshow of the images of the phone
+2. Have a Slideshow of the images of the phone -
  S
-3. All art and graphics to high resolution 
+3. All art and graphics to high resolution -
  M
-4. Have a Formal and simple/light theme
+4. Have a Formal and simple/light theme -
  M
-5. Embedded game will have more darker tones and “gaming” aesthetic
+5. Embedded game will have more darker tones and “gaming” aesthetic -
  M
 
 ## Quality
  
-1. Flid transitions and animation
+1. Flid transitions and animation -
  S
-2. All text and information will follow the same fonts and types of layout
+2. All text and information will follow the same fonts and types of layout -
  M
-3. Product easily maintained by anyone. Easy to use back-end interface
+3. Product easily maintained by anyone. Easy to use back-end interface -
  M
-4. Website and game must work reliably 
+4. Website and game must work reliably -
  M
 
 
