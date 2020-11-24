@@ -1,11 +1,13 @@
-Key:
+## Key:
 Must haves(M): top priority requirements
 Should haves(S): highly desirable 
 Could haves(C): if time allows
 Won’t haves (W): not today
 Functional Requirements
 Priority (MoSCoW)
-User Function
+
+
+## # ## User Function
  
 1.  The user should be able to locate and open the game tab.
 M/S/C/W
@@ -17,8 +19,9 @@ M/S/C/W
  M/S/C/W
 5. The user should be able to see a slideshow of the device.
  M/S/C/W
-Process
 
+
+## Process
 
 1.User can log into the website to see more information
  M/S/C/W
@@ -30,7 +33,7 @@ Process
  M/S/C/W
  
  
-Security
+## Security
  
 1.Encryption to prevent attacks
 M/S/C/W
@@ -42,7 +45,8 @@ M/S/C/W
  M/S/C/W
  5. Anti bot test
  M/S/C/W
-User Interface
+
+## User Interface
  
 1. Hotbar 
  M/S/C/W
@@ -54,7 +58,8 @@ User Interface
  M/S/C/W
 5. Arrows which allow you to cycle through images of the phone
  M/S/C/W
-External Interface
+
+## External Interface
  
 1. Needs to work with existing screens
  M/S/C/W
@@ -65,10 +70,10 @@ External Interface
 4. Needs to read/output data from/to external source (into a excel sheet ect)
  M/S/C/W
  
- 
-Non-Functional Requirements
-Priority (MoSCoW)
-Performance
+# Non-Functional Requirements
+
+
+## Performance
  
 1 Website should flow through the use of simple animations
 M/S/C/W
@@ -80,7 +85,8 @@ M/S/C/W
  M/S/C/W
 5. Website should be easy to use and fit the purpose
  M/S/C/W
-Design
+
+## Design
  
 1. Peel off in the corner which strips off the website into a game screen
  M/S/C/W
@@ -92,7 +98,8 @@ Design
  M/S/C/W
 5. Embedded game will have more darker tones and “gaming” aesthetic
  M/S/C/W
-Quality
+
+## Quality
  
 1. Flid transitions and animation
  M/S/C/W
