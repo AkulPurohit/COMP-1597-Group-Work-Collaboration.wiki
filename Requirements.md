@@ -29,13 +29,10 @@ Won’t haves (W): not today
 
 1.User can log into the website to see more information -
  C
-
 2.The information will be stored in a database -
  W
-
 3. Database should have a table for user accounts -
  W
-
 4. User accounts table should have username and password columns -
  W
  
@@ -44,16 +41,12 @@ Won’t haves (W): not today
  
 1.Encryption to prevent attacks -
  W
-
 2. Authentication -
  C
-
 3.Payment protection -
  W
-
 4. Specific password requirements -
  S
-
  5. Anti bot test -
  W
 
