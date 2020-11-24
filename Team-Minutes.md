@@ -121,6 +121,33 @@ Topic 2
 ....
 ***
 
+# Date & Time: 19/11/20 20:00
+### Participants:
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Website Design needs to be finished
+2. Artwork needs to be in production
+
+Topic 3
+1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
+ 
+
+### Item 1:
+
+### Item 2: 
+
+
+### Any Other Business (AOB)
+
+***
+
+
 (end)
 
 
