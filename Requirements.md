@@ -8,7 +8,7 @@ Priority (MoSCoW)
 
 # Functional Requirements
 
-## # ## User Function
+## User Function
  
 1.  The user should be able to locate and open the game tab.
 M/S/C/W
