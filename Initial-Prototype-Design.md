@@ -28,4 +28,5 @@ The website aspect ratio will be 1920 x 1080p
 ![The Team Page](https://user-images.githubusercontent.com/72607390/100033946-0e96d180-2df3-11eb-9413-046446bce92b.JPG)
 
 ![XP's History Page](https://user-images.githubusercontent.com/72607390/100033969-1b1b2a00-2df3-11eb-950c-f93bb6604056.JPG)
+
 ![Game Page](https://user-images.githubusercontent.com/72607390/100033971-1ce4ed80-2df3-11eb-8b8d-aded7ac221c3.JPG)
