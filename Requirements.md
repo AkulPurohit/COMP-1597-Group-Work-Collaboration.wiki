@@ -13,11 +13,11 @@ Won’t haves (W): not today
 
 ## User Function
  
-1.  The user should be able to locate and open the game tab. -
-M
-2.    User should be able to click through multiple web pages about the product -
-M
-3.The user should be able to load and play the game. -
+1. The user should be able to locate and open the game tab. -
+ M
+2. User should be able to click through multiple web pages about the product -
+ M
+3. The user should be able to load and play the game. -
  M
 4. Users should be able to save their login details for quick sign in. -
  C
@@ -28,7 +28,7 @@ M
 ## Process
 
 1.User can log into the website to see more information -
-C
+ C
 
 2.The information will be stored in a database -
  W
@@ -43,10 +43,10 @@ C
 ## Security
  
 1.Encryption to prevent attacks -
-W
+ W
 
 2. Authentication -
-C
+ C
 
 3.Payment protection -
  W
@@ -55,7 +55,7 @@ C
  S
 
  5. Anti bot test -
-W
+ W
 
 ## User Interface
  
@@ -87,7 +87,7 @@ W
 ## Performance
  
 1 Website should flow through the use of simple animations -
-S
+ S
 2. Websites will only have the necessary functions and so quick refresh rate/load times. -
  S
 3. Game will not be too complex to allow for all devices to be able to play it -
@@ -100,7 +100,7 @@ S
 ## Design
  
 1. Peel off in the corner which strips off the website into a game screen -
-S
+ S
 2. Have a Slideshow of the images of the phone -
  S
 3. All art and graphics to high resolution -
