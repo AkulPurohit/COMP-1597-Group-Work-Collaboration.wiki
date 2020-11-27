@@ -11,7 +11,7 @@ The website aspect ratio will be 1920 x 1080p
 
 ***
 
-# Low Fidelity prototypes
+# Low Fidelity prototypes - Nikhil
 ![Low Fidelity Work](https://user-images.githubusercontent.com/72607390/100162174-dd79d800-2eaa-11eb-821a-ee1a3c6c292d.png)
 
 
