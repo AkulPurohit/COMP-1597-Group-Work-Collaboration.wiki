@@ -181,7 +181,35 @@ Topic 3
 
 ***
 
-# Date & Time: 21/11/20 12:00
+# Date & Time: 20/10/20 14:00
+### Participants:
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Finalise Low Fidelity artwork
+
+
+Topic 2
+1. Finish core website design
+
+
+### Item 1:....
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+
+....
+***
+
+# Date & Time: 27/11/20 12:00
 ### Participants:
 > Akul Purohit
 > Benjamin North
@@ -195,7 +223,7 @@ Topic 1
 
 
 Topic 2
-1. Finalize designs for the About Us page.
+1. Revise designs for the About Us page.
 
 Topic 3
 1. Review other design pages and make amendments if needed.
