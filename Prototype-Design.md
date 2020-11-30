@@ -25,7 +25,7 @@ The website aspect ratio will be 1920 x 1080p
 
 ![Initial Design 1](https://user-images.githubusercontent.com/72608036/100656363-8198ce80-3344-11eb-88a6-69ad73c125be.PNG)
 
-
+![Initial Design 2](https://user-images.githubusercontent.com/72608036/100656492-bb69d500-3344-11eb-9f7a-4d251d722617.PNG)
 
 ![Low Fidelity Work 1](https://user-images.githubusercontent.com/72608036/100653816-d9cdd180-3340-11eb-92b0-2bdb432e8932.jpg)
 
