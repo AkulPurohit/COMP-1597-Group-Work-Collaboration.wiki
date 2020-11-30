@@ -35,7 +35,7 @@ Topic 3
 ***
 
 
-# Date & Time: 016/10/20 14:00
+# Date & Time: 16/10/20 14:00
 ### Participants:
 > Abighel Griza
 > Akul Purohit
@@ -66,7 +66,7 @@ Let whole team know what we need to do or what they missed.
 
 ....
 ***
-# Date & Time: 016/10/20 14:00
+# Date & Time: 09/10/20 14:00
 ### Participants:
 > Abighel Griza
 > Akul Purohit
