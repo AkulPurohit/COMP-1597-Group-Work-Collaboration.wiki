@@ -17,7 +17,9 @@ All Team Minutes uploaded to this page.
 
 Topic 1
 1. Creating the GitHub pages
-1. Setting up Trello and make sure everyone knows how it works
+
+Topic 2
+Setting up Trello and make sure everyone knows how it works
 
 Topic 3
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
@@ -83,7 +85,7 @@ Topic 1
 1. Create and fill out a requirements page
 
 
-Topic 3
+Topic 2
 1. update Trello and git hub accordingly
  
 
@@ -136,7 +138,7 @@ Topic 1
 1. Website Design needs to be finished
 2. Artwork needs to be in production
 
-Topic 3
+Topic 2
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
  
 
