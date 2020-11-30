@@ -1,5 +1,7 @@
 # Website types and style ideas
 
+# Look into if this page is necessary and if not delete or move the information in the correct pages or just remove completely
+
 * Artistic webpage, Graffiti with the game overlay in the centre
 * Modern simplistic/chic site, simple colour schemes and fluid UI 
 * Specialized website ,more data points and facts about the product.
