@@ -108,11 +108,11 @@ Topic 2
 ## Meeting Team Items
 
 Topic 1
-1. Finalise Design layout of website and game type.
+1. Delay in design layout for website.
 
 
 Topic 2
-1. Create smartphone artwork and website background designs
+1. Begin planning for smartphone artwork and website background designs
 
 
 ### Item 1:....
