@@ -1,6 +1,8 @@
 # Team Minutes.
 All Team Minutes uploaded to this page.
 
+# More team minutes with added detail will be needed.
+
 
 ***
 # Date & Time: 09/10/20 14:00
