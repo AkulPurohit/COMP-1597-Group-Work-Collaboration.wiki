@@ -1,6 +1,14 @@
 # Website Layout Design Concepts
 
+Put in brief descripts on what each person did for each of these high fidelity ad low fidelity website work. The descriptions and titles should explain the thought processes and why we chose to do them.
+The information below each image should make since and flow with the other work done.
+All the work needs to have the name of the person or people who worked on it in the title and then talked about in the descriptions below.
+
+
+
 This is a plan of possible website layouts. The website aspect ratio will be 1920 x 1080p to fit most user screens. The website will be fluid to fit almost any aspect ratio.
+
+
 
 
 ***
@@ -12,6 +20,8 @@ The website aspect ratio will be 1920 x 1080p
 ***
 
 # Low Fidelity prototypes - Nikhil
+
+
 ![Low Fidelity Work](https://user-images.githubusercontent.com/72607390/100162174-dd79d800-2eaa-11eb-821a-ee1a3c6c292d.png)
 
 
@@ -19,18 +29,27 @@ The website aspect ratio will be 1920 x 1080p
 
 ![Sign Up Page](https://user-images.githubusercontent.com/72607390/100032961-13f31c80-2df1-11eb-8efb-e95d8592025b.png)
 
+
 ![Home Page](https://user-images.githubusercontent.com/72607390/100033925-076fc380-2df3-11eb-801e-839fabb49b6e.JPG)
+
 
 ![Product Page](https://user-images.githubusercontent.com/72607390/100033928-08a0f080-2df3-11eb-946f-4ac76cb81b89.JPG)
 
+
 ![Contact Us Page](https://user-images.githubusercontent.com/72607390/100033944-0ccd0e00-2df3-11eb-87fa-b0e8287307cb.JPG)
+
 
 ![About Us Page](https://user-images.githubusercontent.com/72607390/100033954-10f92b80-2df3-11eb-9f92-3d0df983e2eb.JPG)
 
+
 ![The Team Page](https://user-images.githubusercontent.com/72607390/100033946-0e96d180-2df3-11eb-9413-046446bce92b.JPG)
+
 
 ![XP's History Page](https://user-images.githubusercontent.com/72607390/100033969-1b1b2a00-2df3-11eb-950c-f93bb6604056.JPG)
 
+
 ![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/100454040-0620ee00-30b4-11eb-9043-2d000154805f.png)
 
+
 ![Game Page](https://user-images.githubusercontent.com/72607390/100033971-1ce4ed80-2df3-11eb-8b8d-aded7ac221c3.JPG)
+
