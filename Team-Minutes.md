@@ -136,11 +136,14 @@ Topic 2
 
 Topic 1
 1. Website Design needs to be finished
-2. Artwork needs to be in production
+
 
 Topic 2
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
- 
+
+
+Topic 3
+1. Artwork needs to be in production
 
 ### Item 1:
 
