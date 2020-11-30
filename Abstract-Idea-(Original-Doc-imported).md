@@ -1,5 +1,9 @@
 # COMP-1597 : Group Work Collaboration
 
+
+# Go through and remove unnecessary work , decide if this is to become the Home page or if you need to move information from one side to another. the homepage will need similar content to what's on this page
+
+
 Akul Purohit
 Benjamin North
 Nikhil Lukha
