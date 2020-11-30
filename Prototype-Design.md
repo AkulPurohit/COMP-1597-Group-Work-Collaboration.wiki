@@ -27,7 +27,7 @@ The website aspect ratio will be 1920 x 1080p
 
 ![Low Fidelity Work 2](https://user-images.githubusercontent.com/72608036/100654010-1e596d00-3341-11eb-8c68-bcf215133737.jpg)
 
-
+![Low Fidelity Work 3](https://user-images.githubusercontent.com/72608036/100654159-52cd2900-3341-11eb-91cc-81f7f7451200.jpg)
 
 # High Fidelity prototype
 
