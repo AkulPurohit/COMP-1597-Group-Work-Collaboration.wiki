@@ -66,6 +66,37 @@ Let whole team know what we need to do or what they missed.
 
 ....
 ***
+# Date & Time: 016/10/20 14:00
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Finalise Trello Set up, Put in tasks and plan next meetings.
+
+
+Topic 2
+1. Confirm Game and website ideas further
+
+Topic 3
+1. Go over Our tasks and roles
+ 
+
+### Item 1:....
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+
+....
+***
 
 
 # Date & Time: 23/10/20 14:00
@@ -79,14 +110,14 @@ Let whole team know what we need to do or what they missed.
 ## Meeting Team Items
 
 Topic 1
-1. Create and fill out a requirements page
+1. Begin work on Marvel to create designs for the website pages.
 
 
 Topic 2
-1. update Trello and git hub accordingly
+1. Create a list of requirements
  
 
-### Item 1: Further finalise the website/game design and layout
+### Item 1: 
 
 ### Item 2: ....
 
