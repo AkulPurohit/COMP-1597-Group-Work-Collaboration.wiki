@@ -109,7 +109,7 @@ Topic 2
 ## Meeting Team Items
 
 Topic 1
-1.Finalise Design layout of website and game type.
+1. Finalise Design layout of website and game type.
 
 
 Topic 2
