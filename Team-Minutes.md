@@ -35,9 +35,6 @@ Topic 3
 ***
 
 
-
-
-***
 # Date & Time: 016/10/20 14:00
 ### Participants:
 > Abighel Griza
@@ -70,7 +67,7 @@ Let whole team know what we need to do or what they missed.
 ....
 ***
 
-***
+
 # Date & Time: 23/10/20 14:00
 ### Participants:
 > Abighel Griza
