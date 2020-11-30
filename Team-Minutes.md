@@ -100,7 +100,6 @@ Topic 2
 ***
 # Date & Time: 13/11/20 14:00
 ### Participants:
-> Abighel Griza
 > Akul Purohit
 > Benjamin North
 > Kamran Hussain
@@ -152,6 +151,37 @@ Topic 3
 
 ### Any Other Business (AOB)
 
+***
+
+# Date & Time: 21/11/20 12:00
+### Participants:
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Finalise Logo designs.
+
+
+Topic 2
+1. Finalize designs for the About Us page.
+
+Topic 3
+1. Review other design pages and make amendments if needed.
+ 
+
+### Item 1:....
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+
+....
 ***
 
 
