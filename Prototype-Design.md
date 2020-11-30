@@ -1,8 +1,10 @@
 # Website Layout Design Concepts
 
-Put in brief descripts on what each person did for each of these high fidelity ad low fidelity website work. The descriptions and titles should explain the thought processes and why we chose to do them.
-The information below each image should make since and flow with the other work done.
-All the work needs to have the name of the person or people who worked on it in the title and then talked about in the descriptions below.
+## Put in brief descripts on what each person did for each of these high fidelity ad low fidelity website work. The descriptions and titles should explain the thought processes and why we chose to do them.
+## The information below each image should make since and flow with the other work done.
+## All the work needs to have the name of the person or people who worked on it in the title and then talked about in the descriptions below.
+
+## Make sure that all of the images are up to date
 
 
 
