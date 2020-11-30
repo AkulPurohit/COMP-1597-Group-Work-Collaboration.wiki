@@ -19,7 +19,7 @@ Topic 1
 1. Creating the GitHub pages
 
 Topic 2
-1.Setting up Trello and make sure everyone knows how it works
+1. Setting up Trello and make sure everyone knows how it works
 
 Topic 3
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
