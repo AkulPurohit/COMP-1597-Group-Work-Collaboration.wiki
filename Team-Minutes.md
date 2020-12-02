@@ -23,12 +23,6 @@ Topic 2
 
 Topic 3
 1. Plan what next weeks objective and meeting and make sure everyone is on the same page.
- 
-
-### Item 1:
-
-### Item 2: 
-
 
 ### Any Other Business (AOB)
 
@@ -54,12 +48,6 @@ Topic 2
 
 Topic 3
 1. Go over Our tasks and roles
- 
-
-### Item 1:....
-
-### Item 2: ....
-
 
 #### Any Other Business (AOB)
 Let whole team know what we need to do or what they missed.
@@ -86,12 +74,6 @@ Topic 2
 Topic 3
 1. Go over Our tasks and roles
  
-
-### Item 1:....
-
-### Item 2: ....
-
-
 #### Any Other Business (AOB)
 Let whole team know what we need to do or what they missed.
 
@@ -117,11 +99,6 @@ Topic 2
 1. Create a list of requirements
  
 
-### Item 1: 
-
-### Item 2: ....
-
-
 #### Any Other Business (AOB)
 ....
 ***
@@ -142,10 +119,6 @@ Topic 1
 Topic 2
 1. Begin planning for smartphone artwork and website background designs
 
-
-### Item 1:....
-
-### Item 2: ....
 
 
 #### Any Other Business (AOB)
@@ -172,9 +145,6 @@ Topic 2
 Topic 3
 1. Artwork needs to be in production
 
-### Item 1:
-
-### Item 2: 
 
 
 ### Any Other Business (AOB)
@@ -197,10 +167,6 @@ Topic 1
 Topic 2
 1. Finish core website design
 
-
-### Item 1:....
-
-### Item 2: ....
 
 
 #### Any Other Business (AOB)
@@ -228,10 +194,6 @@ Topic 2
 Topic 3
 1. Review other design pages and make amendments if needed.
  
-
-### Item 1:....
-
-### Item 2: ....
 
 
 #### Any Other Business (AOB)
