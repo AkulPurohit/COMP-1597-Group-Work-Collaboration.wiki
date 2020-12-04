@@ -66,6 +66,8 @@ Won’t haves (W): not today
  M
 7. Use user friendly icons which are easy to identify at first glance for example a shopping cart for the checkout page. -
  M
+8. In game main menu in order to prevent the game starting instantly -
+M
 
 ## External Interface
  
