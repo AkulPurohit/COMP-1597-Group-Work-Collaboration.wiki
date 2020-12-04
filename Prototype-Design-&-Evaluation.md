@@ -80,7 +80,17 @@ This page includes the coupon code which will allow the users to get a discount 
 ### Application Icons created by Akul, Ben 
 This shows the icons that the Phone will display.
 ![Browser App Icon](https://user-images.githubusercontent.com/72608452/101195911-fe36f000-3657-11eb-8ccd-beaa36559040.png)
+![Game App Icon](https://user-images.githubusercontent.com/72608452/101195914-fecf8680-3657-11eb-8e01-3ae0dcd88b80.png)
+![Camera App Icon](https://user-images.githubusercontent.com/72608452/101195918-ff681d00-3657-11eb-9854-d0639e928d7d.png)
+![Music App Icon](https://user-images.githubusercontent.com/72608452/101195920-0000b380-3658-11eb-863a-efe51193d022.png)
+![Phone App Icon](https://user-images.githubusercontent.com/72608452/101195922-0000b380-3658-11eb-952b-0f4f8efb36e0.png)
+![Playstore App Icon](https://user-images.githubusercontent.com/72608452/101195924-00994a00-3658-11eb-91db-0424574afa70.png)
+![Settings App Icon](https://user-images.githubusercontent.com/72608452/101195925-00994a00-3658-11eb-8f9f-16d0a853bb70.png)
 
 ### Art Designs Created by Kamran
+This shows art designs for the phone and website
+![Logo](https://user-images.githubusercontent.com/72608452/101197181-ae592880-3659-11eb-989a-cc45c9d9fefc.png)
+![Phone with 3 different angles](https://user-images.githubusercontent.com/72608452/101197332-e496a800-3659-11eb-901e-c3007c534362.png)
+![Phone with apps added on](https://user-images.githubusercontent.com/72608452/101197948-a948a900-365a-11eb-8c30-a357757eb523.png)
 
 
