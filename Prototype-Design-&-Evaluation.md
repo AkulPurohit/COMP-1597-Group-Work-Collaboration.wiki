@@ -87,6 +87,7 @@ This shows the icons that the Phone will display.
 ![Playstore App Icon](https://user-images.githubusercontent.com/72608452/101195924-00994a00-3658-11eb-91db-0424574afa70.png)
 ![Settings App Icon](https://user-images.githubusercontent.com/72608452/101195925-00994a00-3658-11eb-8f9f-16d0a853bb70.png)
 ![Phone App Icon](https://user-images.githubusercontent.com/72608452/101209987-a8207780-366c-11eb-9468-ac76e2af6e6a.png)
+![Phone App Icon](https://user-images.githubusercontent.com/72608452/101209987-a8207780-366c-11eb-9468-ac76e2af6e6a.png)
 
 
 ### Art Designs Created by Kamran
