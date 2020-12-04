@@ -62,4 +62,4 @@ Game Page created by Ben
 ![Game Page](https://user-images.githubusercontent.com/72608036/101116946-f0448900-35dd-11eb-807f-174d8cb9170c.PNG)
 
 Game Coupon Page created by Ben
-![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101116954-f2a6e300-35dd-11eb-8675-f83087b7e457.PNG)
+![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101164558-18a7a400-362d-11eb-8ed8-372e10a5f39f.PNG)
