@@ -78,7 +78,8 @@ This page includes the coupon code which will allow the users to get a discount 
 ![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101164558-18a7a400-362d-11eb-8ed8-372e10a5f39f.PNG)
 ***
 ### Application Icons created by Akul, Ben 
-This shows the icons that the Phone will display.
+This shows the icons that the Phone will display on the interactive smartphone that would be on the main home page. the user would be able to either click on a specific app and be redirected to a page with information relating to the app. .e.g:
+If the user clicks on the "camera" icon they would be shown information regarding the multiple cameras on the phone and what each of them do as well as a more detailed specification list.
 
 ![Browser App](https://user-images.githubusercontent.com/72608452/101210491-79ef6780-366d-11eb-925f-fd93fe1e0e48.png)
 ![Camera App](https://user-images.githubusercontent.com/72608452/101210494-7a87fe00-366d-11eb-911d-f048adbee5af.png)
