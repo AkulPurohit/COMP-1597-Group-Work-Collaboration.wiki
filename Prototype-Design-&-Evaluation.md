@@ -24,10 +24,10 @@ Initital Design Sketch 2- This is another initial design of the general layout o
 Low Fidelity Sketch 1- This is the next step of the designs compared to the initial as this has a lot more detail and information. This sketch shows the homepage and the about us page. This was done to test the design features and see if the layout of these pages are acceptable or if we need to change anything for the high fidelity.
 ![Low Fidelity Work 1](https://user-images.githubusercontent.com/72608036/100653816-d9cdd180-3340-11eb-92b0-2bdb432e8932.jpg)
 
-Low Fidelity Sketch 2- This is another low fidelity design showing the 
+Low Fidelity Sketch 2- This is another low fidelity design showing the About us page and the contact us page. This prototype shows the layout of the two pages and how each different element will be individually placed on that page. This will give us an idea of how to organize the page and see what fits well based on where everything is located. 
 ![Low Fidelity Work 2](https://user-images.githubusercontent.com/72608036/100654010-1e596d00-3341-11eb-8c68-bcf215133737.jpg)
 
-
+Low Fidelity Sketch 3- This is the final low fidelity design showing the checkout/basket page and the sign up page. This prototype design shows the outline of how different library elements will be placed and where. This will give us a good idea of how the final creation will look like and give us an idea of the different functions, features and tools that we include on those pages.
 ![Low Fidelity Work 3](https://user-images.githubusercontent.com/72608036/100654159-52cd2900-3341-11eb-91cc-81f7f7451200.jpg)
 
 
