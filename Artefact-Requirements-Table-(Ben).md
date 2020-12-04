@@ -27,6 +27,10 @@ Won’t haves (W): not today
  M
 7. Users should be able to place their orders on the checkout page - 
  M
+8. Users should be able to sign in or create an account on the webpage - 
+M
+9. Users must find the website easy to use and find it user friendly - 
+M
 
 ## Process
 
