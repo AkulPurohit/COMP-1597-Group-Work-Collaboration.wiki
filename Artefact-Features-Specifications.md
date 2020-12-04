@@ -1,5 +1,7 @@
 # Artefact Features/Specifications
 
+Expand on the complexity of our idea
+
 
 ## Website type:
 Artistic webpage, Graffiti with the game overlay in the centre
