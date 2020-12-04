@@ -17,6 +17,7 @@ Full unity game imported into a website page
 
 
 ## Website specifications and design ideas
+Describe the vision for the production
 
 The website will have a formal and minimalist appearance at first glance similar to the “Apple” website or “One plus” site. The corners of the website it will look like the page is “peeling”. If the user clicks on this they will be taken to a mini game (inbrowser). 
 
