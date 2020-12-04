@@ -88,7 +88,7 @@ M
 
 ## Performance
  
-1 Website should flow through the use of simple animations -
+1. Website should flow through the use of simple animations -
  S
 2. Websites will only have the necessary functions and so quick refresh rate/load times. -
  S
@@ -99,7 +99,7 @@ M
 5. Website should be easy to use and fit the purpose -
  M
 6. The game must be programmed with PC resource management in mind -
-M
+ M
 
 ## Design
  
