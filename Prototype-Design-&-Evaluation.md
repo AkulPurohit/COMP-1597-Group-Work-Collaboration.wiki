@@ -70,13 +70,13 @@ This page will allow the users to place their orders and will give them the info
 ![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/101116938-ea4ea800-35dd-11eb-92d6-4ffb7b212edb.PNG)
 ***
 ### Game Page created by Ben
-This page will allow the users to play the game and recieve their individual discount code.
+This page will allow the users to play the game and receive their individual discount code.
 ![Game Page](https://user-images.githubusercontent.com/72608036/101116946-f0448900-35dd-11eb-807f-174d8cb9170c.PNG)
 ***
 ### Game Coupon Page created by Ben
 This page includes the coupon code which will allow the users to get a discount when placing their order of the Gaming Smartphone.
 ![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101164558-18a7a400-362d-11eb-8ed8-372e10a5f39f.PNG)
 ***
-### Images of Icons created by Kamran
+### Application Icons created by Akul, Ben, and Kamran 
 This shows the icons that the Phone will display.
 ![Image of Icons](https://user-images.githubusercontent.com/72608036/101173044-e3ee1980-3639-11eb-89d8-3c8d3e7115e0.PNG)
