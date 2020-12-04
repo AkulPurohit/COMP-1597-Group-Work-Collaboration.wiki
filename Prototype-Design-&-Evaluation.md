@@ -77,6 +77,9 @@ This page will allow the users to play the game and receive their individual dis
 This page includes the coupon code which will allow the users to get a discount when placing their order of the Gaming Smartphone.
 ![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101164558-18a7a400-362d-11eb-8ed8-372e10a5f39f.PNG)
 ***
-### Application Icons created by Akul, Ben, and Kamran 
+### Application Icons created by Akul, Ben 
 This shows the icons that the Phone will display.
-![Image of Icons](https://user-images.githubusercontent.com/72608036/101173044-e3ee1980-3639-11eb-89d8-3c8d3e7115e0.PNG)
+
+
+### Art Designs Created by Kamran
+
