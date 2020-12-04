@@ -23,6 +23,8 @@ Won’t haves (W): not today
  C
 5. The user should be able to see a slideshow of the device. -
  S
+6. The game controls need to be intuitive so that it’s easy to play -
+M
 
 
 ## Process
