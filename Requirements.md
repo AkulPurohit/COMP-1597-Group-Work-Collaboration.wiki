@@ -114,6 +114,8 @@ M
  M
 6. Keep the pages to a minimalist plan in order to bring attention to the images -
  M
+7. Bring attention to the product in the middle of the home and product webpages -
+ M
 
 ## Quality
  
