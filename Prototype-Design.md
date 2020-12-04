@@ -40,29 +40,34 @@ I have created this Low fidelity Design to...
 
 # High Fidelity prototype
 
-![Sign Up Page](https://user-images.githubusercontent.com/72607390/100032961-13f31c80-2df1-11eb-8efb-e95d8592025b.png)
+![Sign Up Page](https://user-images.githubusercontent.com/72608036/101116869-d2772400-35dd-11eb-97e6-25f0dd437739.PNG)
 
 
-![Home Page](https://user-images.githubusercontent.com/72607390/100033925-076fc380-2df3-11eb-801e-839fabb49b6e.JPG)
+![Homepage](https://user-images.githubusercontent.com/72608036/101116875-d5721480-35dd-11eb-96cb-1458ee508806.PNG)
 
 
-![Product Page](https://user-images.githubusercontent.com/72607390/100033928-08a0f080-2df3-11eb-946f-4ac76cb81b89.JPG)
+![Phone Page](https://user-images.githubusercontent.com/72608036/101116881-d7d46e80-35dd-11eb-8815-295a730422a4.PNG)
 
 
-![Contact Us Page](https://user-images.githubusercontent.com/72607390/100033944-0ccd0e00-2df3-11eb-87fa-b0e8287307cb.JPG)
+![Products Page](https://user-images.githubusercontent.com/72608036/101116923-e4f15d80-35dd-11eb-9d4f-1dc5783cee43.PNG)
 
 
-![About Us Page](https://user-images.githubusercontent.com/72607390/100033954-10f92b80-2df3-11eb-9f92-3d0df983e2eb.JPG)
+![Contact Us Page](https://user-images.githubusercontent.com/72608036/101116933-e753b780-35dd-11eb-9ed4-9810cdcae44f.PNG)
 
 
-![The Team Page](https://user-images.githubusercontent.com/72607390/100033946-0e96d180-2df3-11eb-9413-046446bce92b.JPG)
+![About Us Page](https://user-images.githubusercontent.com/72608036/101116891-dacf5f00-35dd-11eb-861e-a9c02ab70fcc.PNG)
 
 
-![XP's History Page](https://user-images.githubusercontent.com/72607390/100033969-1b1b2a00-2df3-11eb-950c-f93bb6604056.JPG)
+![The Team Page](https://user-images.githubusercontent.com/72608036/101116901-df941300-35dd-11eb-9837-8cb93349d1a2.PNG)
 
 
-![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/100454040-0620ee00-30b4-11eb-9043-2d000154805f.png)
+![XP's History Page](https://user-images.githubusercontent.com/72608036/101116908-e28f0380-35dd-11eb-895c-eac3e3f96ccf.PNG)
 
 
-![Game Page](https://user-images.githubusercontent.com/72607390/100033971-1ce4ed80-2df3-11eb-8b8d-aded7ac221c3.JPG)
+![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/101116938-ea4ea800-35dd-11eb-92d6-4ffb7b212edb.PNG)
 
+
+![Game Page](https://user-images.githubusercontent.com/72608036/101116946-f0448900-35dd-11eb-807f-174d8cb9170c.PNG)
+
+
+![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101116954-f2a6e300-35dd-11eb-8675-f83087b7e457.PNG)
