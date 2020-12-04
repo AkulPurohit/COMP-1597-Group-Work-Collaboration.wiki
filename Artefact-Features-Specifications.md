@@ -12,3 +12,8 @@ Single colour gradient, dark ill-lit website, drawing users to the main content.
 Pong game (Could the paddles be the phone?)
 Educational game where you can click through the parts of the phone/older phones to display improvements.
 Full unity game imported into a website page
+
+
+Specific software to create website
+
+
