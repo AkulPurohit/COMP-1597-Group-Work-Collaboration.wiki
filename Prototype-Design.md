@@ -37,7 +37,7 @@ Created by Akul
 Created by Akul
 ![Homepage](https://user-images.githubusercontent.com/72608036/101116875-d5721480-35dd-11eb-96cb-1458ee508806.PNG)
 
-Created by Akul
+Created by Kamran
 ![Phone Page](https://user-images.githubusercontent.com/72608036/101116881-d7d46e80-35dd-11eb-8815-295a730422a4.PNG)
 
 Created by Nikhil 
