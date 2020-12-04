@@ -42,11 +42,11 @@ Won’t haves (W): not today
  
 ## Security
  
-1.Encryption to prevent attacks -
+1. 1.Encryption to prevent attacks -
  W
 2. Authentication -
  C
-3.Payment protection -
+3. Payment protection -
  W
 4. Specific password requirements -
  S
