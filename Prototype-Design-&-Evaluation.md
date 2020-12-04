@@ -79,16 +79,13 @@ This page includes the coupon code which will allow the users to get a discount 
 ***
 ### Application Icons created by Akul, Ben 
 This shows the icons that the Phone will display.
-![Browser App Icon](https://user-images.githubusercontent.com/72608452/101195911-fe36f000-3657-11eb-8ccd-beaa36559040.png)
-![Game App Icon](https://user-images.githubusercontent.com/72608452/101195914-fecf8680-3657-11eb-8e01-3ae0dcd88b80.png)
-![Camera App Icon](https://user-images.githubusercontent.com/72608452/101195918-ff681d00-3657-11eb-9854-d0639e928d7d.png)
-![Music App Icon](https://user-images.githubusercontent.com/72608452/101195920-0000b380-3658-11eb-863a-efe51193d022.png)
-![Phone App Icon](https://user-images.githubusercontent.com/72608452/101195922-0000b380-3658-11eb-952b-0f4f8efb36e0.png)
-![Playstore App Icon](https://user-images.githubusercontent.com/72608452/101195924-00994a00-3658-11eb-91db-0424574afa70.png)
-![Settings App Icon](https://user-images.githubusercontent.com/72608452/101195925-00994a00-3658-11eb-8f9f-16d0a853bb70.png)
-![Phone App Icon](https://user-images.githubusercontent.com/72608452/101209987-a8207780-366c-11eb-9468-ac76e2af6e6a.png)
-![Phone App Icon](https://user-images.githubusercontent.com/72608452/101209987-a8207780-366c-11eb-9468-ac76e2af6e6a.png)
-
+![Browser App](https://user-images.githubusercontent.com/72608452/101210491-79ef6780-366d-11eb-925f-fd93fe1e0e48.png)
+![Camera App](https://user-images.githubusercontent.com/72608452/101210494-7a87fe00-366d-11eb-911d-f048adbee5af.png)
+![Game App](https://user-images.githubusercontent.com/72608452/101210495-7a87fe00-366d-11eb-8a0f-6727cfbfd6ae.png)
+![Music App](https://user-images.githubusercontent.com/72608452/101210497-7b209480-366d-11eb-8ab2-8174c95b37f7.png)
+![Phone App](https://user-images.githubusercontent.com/72608452/101210498-7b209480-366d-11eb-948b-62dba696324d.png)
+![Playstore App](https://user-images.githubusercontent.com/72608452/101210500-7bb92b00-366d-11eb-8699-b5a2d35c664b.png)
+![Settings App](https://user-images.githubusercontent.com/72608452/101210501-7bb92b00-366d-11eb-982e-c544edb22b0b.png)
 
 ### Art Designs Created by Kamran
 This shows art designs for the phone and website
