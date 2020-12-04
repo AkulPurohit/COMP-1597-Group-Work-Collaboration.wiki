@@ -32,6 +32,8 @@ The website aspect ratio will be 1920 x 1080p
 
 # High Fidelity prototype
 Sign Up Page created by Akul
+***
+This Page will have the sign up/in details allowing the users to log in to their account or if they need to create an account.
 ![Sign Up Page](https://user-images.githubusercontent.com/72608036/101116869-d2772400-35dd-11eb-97e6-25f0dd437739.PNG)
 
 Homepage created by Akul
