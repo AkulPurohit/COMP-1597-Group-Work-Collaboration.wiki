@@ -102,6 +102,8 @@ Won’t haves (W): not today
  M
 5. Embedded game will have more darker tones and “gaming” aesthetic -
  M
+6. Keep the pages to a minimalist plan in order to bring attention to the images -
+ M
 
 ## Quality
  
