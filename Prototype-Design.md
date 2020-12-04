@@ -58,8 +58,8 @@ Created by Ben
 Created by Nikhil
 ![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/101116938-ea4ea800-35dd-11eb-92d6-4ffb7b212edb.PNG)
 
-Created by Akul
+Created by Ben
 ![Game Page](https://user-images.githubusercontent.com/72608036/101116946-f0448900-35dd-11eb-807f-174d8cb9170c.PNG)
 
-Created by Akul
+Created by Ben
 ![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101116954-f2a6e300-35dd-11eb-8675-f83087b7e457.PNG)
