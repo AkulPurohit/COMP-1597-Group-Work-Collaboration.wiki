@@ -50,7 +50,7 @@ This page will show the products and give the users the opportunity to find more
 ![Products Page](https://user-images.githubusercontent.com/72608036/101116923-e4f15d80-35dd-11eb-9d4f-1dc5783cee43.PNG)
 ***
 ### Contact Us Page created by Akul and Ben
-This page will allow the users to retrieve any contact details such as phone numbers or email addresses if they want to get in touch.
+This page will allow the users to find any contact details such as phone numbers or email addresses if they have an issue with the website or product.
 ![Contact Us Page](https://user-images.githubusercontent.com/72608036/101116933-e753b780-35dd-11eb-9ed4-9810cdcae44f.PNG)
 ***
 ### About Us Page created by Nikhil and Ben
