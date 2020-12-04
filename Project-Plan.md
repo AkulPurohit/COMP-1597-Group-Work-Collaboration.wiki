@@ -1,6 +1,6 @@
 # planning Techniques and software used to plan
 
-Agile methodology will be used rather than waterfall
+The Gantt chart below was created on group Gantt chart creator , where each group member populated their time line with what they needed to do. this was then discussed and before finalising. (The gantt chart is scaled in Weeks per column).
 
 
 # Gant chart
