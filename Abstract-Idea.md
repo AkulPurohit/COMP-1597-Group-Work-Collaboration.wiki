@@ -19,8 +19,8 @@ Final idea draft:
 Website that is formal at first glance but once you begin to look deeper you can find/play a game, once the game is completed you get a discount code that you can use to purchase a product.
 
 
-# Website Idea: Website with embedded game
-## The artefact: Gaming smartphone website 
+
+## The artefact: Gaming smartphone website with embed game 
 
 The website created will have a formal and smart appearance at first glance similar to the “Apple” website or “One plus” site. However if a user takes a closer look at the corners of the website they will be taken to a mini game (in-browser). After completing this game they will be taken to another page which would give the user a discount on the new smartphone. The game would show the smartphone design and specification in the background through the use of basic animations. The website will include all of the information about the device such as specification as well as information about the company, support page ect. It will also include moving images to make the website flow smoothly.
 
