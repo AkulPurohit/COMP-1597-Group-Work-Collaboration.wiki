@@ -43,7 +43,7 @@ Created by Akul
 Created by Nikhil 
 ![Products Page](https://user-images.githubusercontent.com/72608036/101116923-e4f15d80-35dd-11eb-9d4f-1dc5783cee43.PNG)
 
-Created by Akul
+Created by Akul and Ben
 ![Contact Us Page](https://user-images.githubusercontent.com/72608036/101116933-e753b780-35dd-11eb-9ed4-9810cdcae44f.PNG)
 
 Created by Nikhil and Ben
