@@ -1,13 +1,6 @@
 # Artefact Features/Specifications
 
 
-Description of the specific artefacts attributes, e.g game page, Website main content, website pages, special attributes explained.
-
-Why we need these attributes.
-
-
-
-
 ## Website type:
 Artistic webpage, Graffiti with the game overlay in the centre
 Modern simplistic/chic site, simple colour schemes and fluid UI 
