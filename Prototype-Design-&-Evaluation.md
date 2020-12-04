@@ -15,16 +15,16 @@ The website aspect ratio will be 1920 x 1080p
 
 ### Low Fidelity prototypes - Nikhil
 
-Initial Design Sketch 1- This is a initial design of how the layout of the website might look. It will have a 
+Initial Design Sketch 1- This is a initial design of how the layout of the website might look. It has a brief sketch of different components that will be added in to the website
 ![Initial Design 1](https://user-images.githubusercontent.com/72608036/100656363-8198ce80-3344-11eb-88a6-69ad73c125be.PNG)
 
-
+Initital Design Sketch 2- This is another initial design of the general layout of how the website will look. I have added in different components and changed the layout compared to the fist initial design. This will allow us to decide which layout is best suited for the website.
 ![Initial Design 2](https://user-images.githubusercontent.com/72608036/100656492-bb69d500-3344-11eb-9f7a-4d251d722617.PNG)
 
-
+Low Fidelity Sketch 1- This is the next step of the designs compared to the initial as this has a lot more detail and information. This sketch shows the homepage and the about us page. This was done to test the design features and see if the layout of these pages are acceptable or if we need to change anything for the high fidelity.
 ![Low Fidelity Work 1](https://user-images.githubusercontent.com/72608036/100653816-d9cdd180-3340-11eb-92b0-2bdb432e8932.jpg)
 
-
+Low Fidelity Sketch 2- This is another low fidelity design showing the 
 ![Low Fidelity Work 2](https://user-images.githubusercontent.com/72608036/100654010-1e596d00-3341-11eb-8c68-bcf215133737.jpg)
 
 
