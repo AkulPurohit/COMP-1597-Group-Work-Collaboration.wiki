@@ -6,7 +6,7 @@ Nikhil Lukha
 Kamran Hussain
 Abighel Griza
 
-## Artefact brainstorming Ideas:
+### ## Artefact brainstorming Ideas:
 Smartphone app
 Website
 Game
