@@ -13,7 +13,7 @@ The website aspect ratio will be 1920 x 1080p
 
 ***
 
-### Low Fidelity prototypes - Nikhil
+### Low Fidelity prototypes - Created by Nikhil
 
 Initial Design Sketch 1- This is a initial design of how the layout of the website might look. It has a brief sketch of different components that will be added in to the website
 ![Initial Design 1](https://user-images.githubusercontent.com/72608036/100656363-8198ce80-3344-11eb-88a6-69ad73c125be.PNG)
