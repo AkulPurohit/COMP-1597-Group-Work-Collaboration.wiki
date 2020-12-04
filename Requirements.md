@@ -97,6 +97,8 @@ M
  M
 5. Website should be easy to use and fit the purpose -
  M
+6. The game must be programmed with PC resource management in mind -
+M
 
 ## Design
  
