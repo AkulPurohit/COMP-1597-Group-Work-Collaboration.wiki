@@ -30,9 +30,9 @@ Won’t haves (W): not today
 
 ## Process
 
-1.User can log into the website to see more information -
+1. User can log into the website to see more information -
  C
-2.The information will be stored in a database -
+2. The information will be stored in a database -
  W
 3. Database should have a table for user accounts -
  W
