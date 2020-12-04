@@ -26,5 +26,7 @@ The website will use a 16:10/1920×1080 ratio (Will work with most standard 1080
 
 The website will include all of the information about the device such as specification as will as information about the company, support page ect. It will also include moving images or gifs to make the website flow smoothly.
 
+## Embedded game specification
+
 
 
