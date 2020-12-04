@@ -25,7 +25,7 @@ Won’t haves (W): not today
  S
 6. The game controls need to be intuitive so that it’s easy to play -
 M
-
+7. Users should be able to place their orders on the checkout page
 
 ## Process
 
