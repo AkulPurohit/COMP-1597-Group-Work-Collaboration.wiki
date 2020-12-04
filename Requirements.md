@@ -62,6 +62,10 @@ Won’t haves (W): not today
  W
 5. Arrows which allow you to cycle through images of the phone -
  S
+6. Loading bar for when opening the game -
+ M
+7. Use user friendly icons which are easy to identify at first glance for example a shopping cart for the checkout page. -
+ M
 
 ## External Interface
  
