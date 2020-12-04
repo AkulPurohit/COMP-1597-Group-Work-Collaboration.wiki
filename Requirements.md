@@ -116,6 +116,8 @@ M
  M
 7. Bring attention to the product in the middle of the home and product webpages -
  M
+8. Make it easy to differentiate between the different contact methods by utilising icons based around real items -
+ M
 
 ## Quality
  
