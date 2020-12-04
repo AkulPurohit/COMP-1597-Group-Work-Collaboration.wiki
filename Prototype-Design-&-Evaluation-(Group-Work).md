@@ -34,11 +34,11 @@ Low Fidelity Sketch 3- This is the final low fidelity design showing the checkou
 # High Fidelity prototype
 ***
 ### Sign Up Page created by Akul
-This Page will have the sign up/in details allowing the users to log in to their account or if they need to create an account.
+This Page will have the sign up/in details allowing the users to log in to their account or if they need to create an account. This would tie into the basket page as the user would be able to use the account to purchase a product or track shipments as well as other uses.
 ![Sign Up Page](https://user-images.githubusercontent.com/72608036/101116869-d2772400-35dd-11eb-97e6-25f0dd437739.PNG)
 ***
 ### Homepage created by Akul
-This page will have the introduction to the website followed by some images.
+This page will have the introduction to the website followed by some images. It would also contain all of the interactive image and image slide show regarding the gaming smartphone. It would also have fluid animations helping to showcase the artefact.
 ![Homepage](https://user-images.githubusercontent.com/72608036/101116875-d5721480-35dd-11eb-96cb-1458ee508806.PNG)
 ***
 ### Phone Page created by Kamran
