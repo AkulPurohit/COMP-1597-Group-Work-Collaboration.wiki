@@ -47,7 +47,7 @@ Won’t haves (W): not today
  W
 4. Specific password requirements -
  S
- 5. Anti bot test -
+5. Anti bot test -
  W
 
 ## User Interface
