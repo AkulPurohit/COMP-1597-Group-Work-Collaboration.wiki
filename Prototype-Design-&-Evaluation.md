@@ -38,32 +38,42 @@ This Page will have the sign up/in details allowing the users to log in to their
 ![Sign Up Page](https://user-images.githubusercontent.com/72608036/101116869-d2772400-35dd-11eb-97e6-25f0dd437739.PNG)
 ***
 ### Homepage created by Akul
+This page will have the introduction to the website followed by some images.
 ![Homepage](https://user-images.githubusercontent.com/72608036/101116875-d5721480-35dd-11eb-96cb-1458ee508806.PNG)
 ***
 ### Phone Page created by Kamran
+This page will show the Phone and the different applications you will be able to use on the phone.
 ![Phone Page](https://user-images.githubusercontent.com/72608036/101116881-d7d46e80-35dd-11eb-8815-295a730422a4.PNG)
 ***
 ### Products Page created by Nikhil 
+This page will show the products and give the users the opportunity to find more out about the phone and for them to purchase the phone.
 ![Products Page](https://user-images.githubusercontent.com/72608036/101116923-e4f15d80-35dd-11eb-9d4f-1dc5783cee43.PNG)
 ***
 ### Contact Us Page created by Akul and Ben
+This page will allow the users to retrieve any contact details such as phone numbers or email addresses if they want to get in touch.
 ![Contact Us Page](https://user-images.githubusercontent.com/72608036/101116933-e753b780-35dd-11eb-9ed4-9810cdcae44f.PNG)
 ***
 ### About Us Page created by Nikhil and Ben
+This page will include the Background of the Artefact and show briefly the team members, if they want more information they are able to click on the dropdown and navigate to that certain page.
 ![About Us Page](https://user-images.githubusercontent.com/72608036/101116891-dacf5f00-35dd-11eb-861e-a9c02ab70fcc.PNG)
 ***
 ### Team Page created by Ben
+This page will have the information of the team and their own individual background.
 ![The Team Page](https://user-images.githubusercontent.com/72608036/101116901-df941300-35dd-11eb-9837-8cb93349d1a2.PNG)
 ***
 ### XP's History created by Ben
+This page will have the History and Background of XP. 
 ![XP's History Page](https://user-images.githubusercontent.com/72608036/101116908-e28f0380-35dd-11eb-895c-eac3e3f96ccf.PNG)
 ***
 Checkout/Basket Page created by Nikhil
+This page will allow the users to place their orders and will give them the information needed about the product or shipping details and they will be able to add in their own personal information.
 ![Checkout/Basket Page](https://user-images.githubusercontent.com/72608036/101116938-ea4ea800-35dd-11eb-92d6-4ffb7b212edb.PNG)
 ***
 ### Game Page created by Ben
+This page will allow the users to play the game and recieve their individual discount code.
 ![Game Page](https://user-images.githubusercontent.com/72608036/101116946-f0448900-35dd-11eb-807f-174d8cb9170c.PNG)
 ***
 ### Game Coupon Page created by Ben
+This page includes the coupon code which will allow the users to get a discount when placing their order of the Gaming Smartphone.
 ![Game Coupon Page](https://user-images.githubusercontent.com/72608036/101164558-18a7a400-362d-11eb-8ed8-372e10a5f39f.PNG)
 ***
