@@ -1,6 +1,8 @@
-# Artefact Features/Specifications
-
 # COMP-1597 : Group Work Collaboration
+------------------------------------------------------------
+
+
+# Artefact Features/Specifications
 
 Akul Purohit
 Benjamin North
@@ -19,7 +21,6 @@ Educational game where you can click through the parts of the phone/older phones
 
 Final idea draft:
 Website that is formal at first glance but once you begin to look deeper you can find/play a game, once the game is completed you get a discount code that you can use to purchase a product.
-
 
 
 ## The artefact: Gaming smartphone website with embed game 
