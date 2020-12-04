@@ -2,7 +2,7 @@
 ------------------------------------------------------------
 
 
-# Artefact Features/Specifications
+## Artefact Features/Specifications
 
 Akul Purohit
 Benjamin North
