@@ -6,8 +6,4 @@ Agile methodology will be used rather than waterfall
 # Gant chart
 Create and upload copy of the Gant chart
 https://plan.toggl.com/#timeline/681403/teams/680917?zoom=month
-
-
-
-
-# Other planning software and how/why we chose to use it rather than something else 
+![Gantt Chart1](https://user-images.githubusercontent.com/72607390/101198038-c54c4a80-365a-11eb-89f5-822f97356145.jpg)
