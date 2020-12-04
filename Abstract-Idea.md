@@ -19,19 +19,6 @@ Final idea draft:
 Website that is formal at first glance but once you begin to look deeper you can find/play a game, once the game is completed you get a discount code that you can use to purchase a product.
 
 
-## Website type:
-Artistic webpage, Graffiti with the game overlay in the centre
-Modern simplistic/chic site, simple colour schemes and fluid UI 
-Specialized website , more data points and facts about the product.
-Strictly functional website, only includes what is needed and clearly portrays information.
-Single colour gradient, dark ill-lit website, drawing users to the main content.
-
-## Types of embedded game types:
-Pong game (Could the paddles be the phone?)
-Educational game where you can click through the parts of the phone/older phones to display improvements.
-Full unity game imported into a website page
-
-
 # Final Idea: Website with embedded game
 
 The artefact: Gaming smartphone website 
