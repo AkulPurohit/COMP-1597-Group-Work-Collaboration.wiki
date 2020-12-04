@@ -79,7 +79,8 @@ This page includes the coupon code which will allow the users to get a discount 
 ***
 ### Application Icons created by Akul, Ben 
 This shows the icons that the Phone will display.
-
+![Browser App Icon](https://user-images.githubusercontent.com/72608452/101195911-fe36f000-3657-11eb-8ccd-beaa36559040.png)
 
 ### Art Designs Created by Kamran
+
 
