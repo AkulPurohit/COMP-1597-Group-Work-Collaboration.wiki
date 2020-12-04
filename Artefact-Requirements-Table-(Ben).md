@@ -30,13 +30,15 @@ M
 
 ## Process
 
-1.User can log into the website to see more information -
+1.Encryption to prevent attacks -
+ W
+2. Authentication -
  C
-2.The information will be stored in a database -
+3.Payment protection -
  W
-3. Database should have a table for user accounts -
- W
-4. User accounts table should have username and password columns -
+4. Specific password requirements -
+ S
+5. Anti bot test -
  W
  
  
