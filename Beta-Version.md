@@ -5,9 +5,7 @@ The Beta Version should be included by the end of Sprint 2. (12/02/2021)
 
 
 **To view bata website files**
-https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/13#issue-808873139
-
-
+[Bata Website Files Link](https://drive.google.com/drive/folders/14TT7u5ep94qeS2WY322ZYu5C5xkxaaFW?usp=sharing)
 
 
 
