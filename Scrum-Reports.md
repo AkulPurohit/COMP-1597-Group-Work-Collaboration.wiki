@@ -74,6 +74,83 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **************************************************************************
 
+*******************************
+
+# Sprint number: 2
+Dates: Week 2.3-2.4 (29th January 2021- 05th February 2021)
+Scrum Master: [Abigail A Griza]
+
+**Tasks set for the Sprint (Sprint Backlog):**
+
+1. The items that have been chosen to have been taken from the group requirements that were completed om the Github Collaboration. The most important requirements have been chosen to show the main needs of the final artefact.
+
+1. The items chosen from the Product Backlog (i.e., your group requirements) that will be produced in this specific Sprint.  The Sprint output(s) should have working functionality.
+
+## Some of the MUST HAVES requirements
+
+* The website should have multiple pages and allow users to easily interact.
+
+* Website should be easy to use.
+
+* Have a Formal and simple/light theme.
+
+* All art and graphics to high resolution
+
+
+**TASKS TO COMPLETE TO ACCOMPLISH THE REQUIREMENTS**
+
+* Have the main structure of the website
+* Finalise the artwork of the game. 
+
+**Designer- Nikhil and Abighel**
+
+* Create the game design.
+* Finalise the background of the game.
+* Work on the 3D Models for the Phone and the Game.
+
+
+**Artist- Kamran**
+
+* Working on assets.
+* Complete the research on website animations/ complete the animations work.
+
+
+**Developers- Ben and Akul**
+
+* Create the basic website.
+* Create the headers (Ben)
+* Get the base game done (prototype)
+* Polish the HTML.
+
+
+
+### BACKLOG
+
+**Backlog insert here**
+
+
+
+
+
+
+
+Sprint Review - Report on what has been done and how: 
+
+The sprint review was held on <Friday 29th January 2020> and attended by <Nikhil Lukha, Kamran Hussain, Benjamin North, Akul Purohit>. 
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+<first output/decision>
+
+<second output/decision> 
+.
+.
+.etc.
+
+
+**************************************************************************
+
+
 
 
 
