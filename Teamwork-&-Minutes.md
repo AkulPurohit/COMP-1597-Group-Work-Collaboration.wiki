@@ -201,6 +201,62 @@ Let whole team know what we need to do or what they missed.
 
 ....
 ***
+# Date & Time: 22/01/20 12:00
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Plan the different aspects allowing us to complete the artefact.
 
 
+Topic 2
+1. Go over the plans from Term 1
+
+Topic 3
+1. Pick the scrum master.
+ 
+
+
+#### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+
+....
+***
+# Date & Time: 29/01/20 12:00
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Artist must create the remaining high quality art
+
+
+Topic 2
+1. Developers should have the basic structure for the website.
+
+Topic 3
+1. Designer need to create the remaining Github pages and update them.
+
+Topic 4
+1. Go over sprint 1 and create the backlog for anything incomplete.
+ 
+
+
+#### Any Other Business (AOB)
+Let whole team know what we need to do or what they missed.
+Next Scrum master must begin their sprint.
+
+....
+***
 
