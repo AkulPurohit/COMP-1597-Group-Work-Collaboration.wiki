@@ -255,6 +255,7 @@ Topic 4
 
 #### Any Other Business (AOB)
 Let whole team know what we need to do or what they missed.
+
 Next Scrum master must begin their sprint.
 
 ....
