@@ -11,6 +11,7 @@ SPRINT 4
 Sprint number: 1
 Dates: Week 2.1-2.2 (18th January 2021-29th January 2021)
 Scrum Master: [Nikhil Lukha]
+
 Tasks set for the Sprint (Sprint Backlog):
 
 1.	The items that have been chosen to have been taken from the group requirements that were completed om the Github Collaboration. The most important requirements have been chosen to show the main needs of the final artefact.
