@@ -260,4 +260,25 @@ Next Scrum master must begin their sprint.
 
 ....
 ***
+# Date & Time: 05/02/20 12:00
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+ 
+## Meeting Team Items
 
+
+Topic 1
+1. Complete the beta version of the website
+
+Topic 2
+1. Once the beta version is complete, create a video explaining the pages
+
+
+#### Any Other Business (AOB)
+Go over the tasks and put anything incomplete in the backlog 
+
+....
