@@ -6,8 +6,7 @@
 **To view bata website files**
 
 files available under "Code" section of wiki
-[Bata Website Files Link](https://drive.google.com/drive/folders/14TT7u5ep94qeS2WY322ZYu5C5xkxaaFW?usp=sharing)
-
+[Website bata files](https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/13#issue-808873139)
 
 
 
