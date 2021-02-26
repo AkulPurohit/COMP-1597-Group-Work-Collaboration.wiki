@@ -347,6 +347,7 @@ Topic 4
 
 
 #### Any Other Business (AOB)
+* Make sure sprint 1 file has been added to GitHub and shared with team
 * Upload the sprint 2 plan onto git hub and google shared drive for group access. 
 * talk to different group members top get the necessary work to progress in there area
 * Go over Sprint 2 work and relay if given tasks are realistic given the scope and time frame.
@@ -354,3 +355,39 @@ Topic 4
 * look into artefact changes more and compile all research done to decide what will be changed by next meeting.
 ***
 
+***
+# Date & Time: 05/02/21 12:52 AM
+### Participants:
+> Abighel Griza
+> Akul Purohit
+> Benjamin North
+> Kamran Hussain
+> Nikhil Lukha
+
+## Meeting Team Items
+
+Topic 1
+1. Confirm and have sprint 2 explained by Abighel Griza and what's needs to be done by the end of it.
+
+Topic 2
+1. Have Sprint 1 files uploaded to shared area and on Git hub
+
+Topic 3
+1. Go over work done so far into sprint 2 and any extra backlog work completed.
+
+Topic 4
+1. Go over and split up Git hub based work
+
+### Item 1: Confirmed and have sprint 2 explained by Abighel Griza. all team members understand what they must complete by end the end of sprint 2.
+### Item 2: Went over added CSS and HTML work done, confirmed choice to improve website by implementing a 3D unity game rather than 2D as a team
+### Item 3: Nikhil confirmed sprint 1 work was completed and all necessary work for sprint 1 showcase
+### Item 4: Went over what needs to be accomplished before Bata website showcase at the end of sprint 1, Designers elected to do the short showcasing video and to upload to GitHub on time.
+
+
+#### Any Other Business (AOB)
+* Make sure sprint 1 file has been added to GitHub and shared with team
+* Upload the sprint 2 plan onto git hub and google shared drive for group access. 
+* talk to different group members top get the necessary work to progress in there area
+* have all work done leading to sprint 2 end to other team members for group marking and input for improvements.
+* Make sure that all relevant work was uploaded to git hub before Bata video/showcase deadline
+***
