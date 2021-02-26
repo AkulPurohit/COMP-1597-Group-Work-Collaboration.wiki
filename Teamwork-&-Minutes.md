@@ -382,12 +382,50 @@ Topic 4
 ### Item 2: Went over added CSS and HTML work done, confirmed choice to improve website by implementing a 3D unity game rather than 2D as a team
 ### Item 3: Nikhil confirmed sprint 1 work was completed and all necessary work for sprint 1 showcase
 ### Item 4: Went over what needs to be accomplished before Bata website showcase at the end of sprint 1, Designers elected to do the short showcasing video and to upload to GitHub on time.
+### Item 5: Conformed that Designers and Artists would focus on completing 3D models for website and creating the Textures needed for the final game/ models made.
+### Item 6: Confirm to have majority of work chosen to be done by the "11/02/2021" and to have a functioning prototype and video submitted by the "12/02/2021"
 
 
 #### Any Other Business (AOB)
 * Make sure sprint 1 file has been added to GitHub and shared with team
+* Make sure all art work is uploaded as soon as possible to use on website
 * Upload the sprint 2 plan onto git hub and google shared drive for group access. 
 * talk to different group members top get the necessary work to progress in there area
 * have all work done leading to sprint 2 end to other team members for group marking and input for improvements.
 * Make sure that all relevant work was uploaded to git hub before Bata video/showcase deadline
+* update nav-bar to have the it listed as "Home, Contact us and About us
+***
+
+***
+# Date & Time: 19/02/21 12:52 AM
+### Participants:
+> Kamran Hussain
+> Nikhil Lukha
+
+## Meeting Team Items
+
+Topic 1
+1. Discus the feedback from the Bata game and what needs to be done.
+
+Topic 2
+1.Find out what needs to be done to improve on the feedback given back
+Topic 3
+1. using the information learned from the work done sop far use it to create a 3rd sprint and have the basis of what needs to be done explained to the group
+Topic 4
+1. Make sure all of the most current work has been uploaded to the correct places and discuss what can be improved, what needs to be re done and what needs not more improvement
+Topic 5
+1. Update the backlogs for the scrum templates/reports and GitHub
+
+
+### Item 1:
+### Item 2: 
+### Item 3:
+### Item 4: 
+
+#### Any Other Business (AOB)
+* 
+* 
+* 
+* 
+* 
 ***
