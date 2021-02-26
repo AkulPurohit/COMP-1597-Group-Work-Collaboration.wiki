@@ -291,7 +291,7 @@ Go over the tasks and put anything incomplete in the backlog
 
 
 ***
-# Date & Time: 01/01/21 21:00
+# Date & Time: 22/01/21 21:00
 ### Participants:
 > Akul Purohit
 > Benjamin North
@@ -319,30 +319,38 @@ Topic 3
 ***
 
 ***
-# Date & Time: 01/01/21 21:00
+# Date & Time: 30/01/21 21:00
 ### Participants:
+> Abighel Griza
 > Akul Purohit
 > Benjamin North
+> Kamran Hussain
 > Nikhil Lukha
- 
+
 ## Meeting Team Items
 
 Topic 1
-1. Go over all of the previous terms work and work out a structure on what needs to be done and who will be taking lead for the first sprint.
+1. To go over entire sprint 1 work completed
 
 Topic 2
-1. Work through what the main focus on the first sprint will be able make sure the whole team has a understanding on what will need to be accomplished by the end of the term.
+1. Give input on improvements needed to be done and added to the backlog for the sprint
 
 Topic 3
+1. Go over the next scrum masters roles and responsibilities. as well as suggesting what areas of focus are important to different team members corresponding roles.
 
-### Item 1: Nikhil Lukha chosen to be the scrum master for sprint 1, Abighel Griza - scrum master for sprint 2, Kamran Hussain - sprint 3 scrum master, Akul Purohit & Benjamin North as the final sprint 4 scrum masters.
+Topic 4
+1. Decide if team has been successful at communicating and working effectively to meet the deadlines previously set.
 
-### Item 2: ....
+### Item 1: Discussed previously mentioned topics and worked through to find art and design work had not been completed entirely.
+### Item 2: Went over programming work (HTML and CSS work) and discussed possible improvements regarding the placements of menus and different design language.
+### Item 3: Discussed potential changing the artefact "game" section from 2d web based to a 3d game.
 
 
 #### Any Other Business (AOB)
-* Upload the sprint 1 plan onto git hub and google shared drive for group access. 
-* Go over Sprint 1 work and relay if given tasks are realistic given the scope and time frame.
-* have all work done leading to sprint 1 end to other team members for group marking and input for improvements.
+* Upload the sprint 2 plan onto git hub and google shared drive for group access. 
+* talk to different group members top get the necessary work to progress in there area
+* Go over Sprint 2 work and relay if given tasks are realistic given the scope and time frame.
+* have all work done leading to sprint 2 end to other team members for group marking and input for improvements.
+* look into artefact changes more and compile all research done to decide what will be changed by next meeting.
 ***
 
