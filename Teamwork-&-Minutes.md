@@ -1,7 +1,6 @@
 # Team Minutes.
-All Team Minutes uploaded to this page.
+All Team Minutes uploaded to this page documenting the discussions and decisions made during group calls with various team members.
 
-# More team minutes with added detail will be needed.
 
 # 2020
 ***
