@@ -291,7 +291,7 @@ Go over the tasks and put anything incomplete in the backlog
 
 
 ***
-# Date & Time: 01/01/21 
+# Date & Time: 01/01/21 21:00
 ### Participants:
 > Akul Purohit
 > Benjamin North
@@ -313,5 +313,36 @@ Topic 3
 
 
 #### Any Other Business (AOB)
-....
+* Upload the sprint 1 plan onto git hub and google shared drive for group access. 
+* Go over Sprint 1 work and relay if given tasks are realistic given the scope and time frame.
+* have all work done leading to sprint 1 end to other team members for group marking and input for improvements.
 ***
+
+***
+# Date & Time: 01/01/21 21:00
+### Participants:
+> Akul Purohit
+> Benjamin North
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Go over all of the previous terms work and work out a structure on what needs to be done and who will be taking lead for the first sprint.
+
+Topic 2
+1. Work through what the main focus on the first sprint will be able make sure the whole team has a understanding on what will need to be accomplished by the end of the term.
+
+Topic 3
+
+### Item 1: Nikhil Lukha chosen to be the scrum master for sprint 1, Abighel Griza - scrum master for sprint 2, Kamran Hussain - sprint 3 scrum master, Akul Purohit & Benjamin North as the final sprint 4 scrum masters.
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+* Upload the sprint 1 plan onto git hub and google shared drive for group access. 
+* Go over Sprint 1 work and relay if given tasks are realistic given the scope and time frame.
+* have all work done leading to sprint 1 end to other team members for group marking and input for improvements.
+***
+
