@@ -3,7 +3,7 @@ All Team Minutes uploaded to this page.
 
 # More team minutes with added detail will be needed.
 
-
+# 2020
 ***
 # Date & Time: 09/10/20 14:00
 ### Participants:
@@ -282,3 +282,9 @@ Topic 2
 Go over the tasks and put anything incomplete in the backlog 
 
 ....
+
+
+
+******************************
+
+# 2021
