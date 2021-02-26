@@ -287,3 +287,31 @@ Go over the tasks and put anything incomplete in the backlog
 ******************************
 
 # 2021
+
+
+
+***
+# Date & Time: 01/01/21 
+### Participants:
+> Akul Purohit
+> Benjamin North
+> Nikhil Lukha
+ 
+## Meeting Team Items
+
+Topic 1
+1. Go over all of the previous terms work and work out a structure on what needs to be done and who will be taking lead for the first sprint.
+
+Topic 2
+1. Work through what the main focus on the first sprint will be able make sure the whole team has a understanding on what will need to be accomplished by the end of the term.
+
+Topic 3
+
+### Item 1: Nikhil Lukha chosen to be the scrum master for sprint 1, Abighel Griza - scrum master for sprint 2, Kamran Hussain - sprint 3 scrum master, Akul Purohit & Benjamin North as the final sprint 4 scrum masters.
+
+### Item 2: ....
+
+
+#### Any Other Business (AOB)
+....
+***
