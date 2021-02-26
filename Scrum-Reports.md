@@ -151,7 +151,80 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 **************************************************************************
 
+*******************************
 
+# Sprint number: 3
+Dates: 12th – 26th February
+Scrum Master: [Kamran Hussain]
+
+**Tasks set for the Sprint (Sprint Backlog):**
+
+1. The items that have been chosen to have been taken from the group requirements that were completed om the Github Collaboration. The most important requirements have been chosen to show the main needs of the final artefact.
+
+1. The items chosen from the Product Backlog (i.e., your group requirements) that will be produced in this specific Sprint.  The Sprint output(s) should have working functionality.
+
+## Some of the MUST HAVES requirements
+
+* The website should have multiple pages and allow users to easily interact.
+
+* Website should be easy to use.
+
+* Have a Formal and simple/light theme.
+
+* All art and graphics to high resolution
+
+
+**TASKS TO COMPLETE TO ACCOMPLISH THE REQUIREMENTS**
+
+* Have the main structure of the website
+* Finalise the artwork of the game. 
+
+**Designer- Nikhil and Abighel**
+
+* Finalise 3D model for the phone and game
+* Upload Beta video
+* Work on textures for the 3D model
+* Work on CSS  
+
+
+**Artist- Kamran**
+
+* Work on sprites for the 3D game 
+* Begin work on 3D model of the phone
+* Design final artwork
+
+
+**Developers- Ben and Akul**
+
+* Work on the 3D game
+* Polish the website
+
+
+### BACKLOG
+
+**Backlog insert here**
+
+
+
+
+
+
+
+Sprint Review - Report on what has been done and how: 
+
+The sprint review was held on <Friday 29th January 2020> and attended by <Nikhil Lukha, Kamran Hussain, Benjamin North, Akul Purohit>. 
+
+Before approving or rejecting the Sprint backlog items as noted above, key outputs and decisions from the review were:
+
+<first output/decision>
+
+<second output/decision> 
+.
+.
+.etc.
+
+
+**************************************************************************
 
 
 
