@@ -9,7 +9,9 @@ files available under "Code" section of wiki
 [Website bata files](https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/13#issue-808873139)
 
 
-
+****
+Beta Video Created by Nikhil 
+[Beta Video](https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/14#issue-820535722)
 
 
 
