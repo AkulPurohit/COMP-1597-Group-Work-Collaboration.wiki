@@ -417,7 +417,7 @@ Topic 5
 1. Update the backlogs for the scrum templates/reports and GitHub
 
 
-### Item 1:
+### Item 1:confirmed that Nikhil and Kamran would update this teams minutes and add it to git hub.
 ### Item 2: 
 ### Item 3:
 ### Item 4: 
@@ -429,3 +429,42 @@ Topic 5
 * 
 * 
 ***
+
+# Date & Time: 26/02/21 12:52 AM
+### Participants:
+> Akul Purohit
+> Benjamin North
+
+> Nikhil Lukha
+
+## Meeting Team Items
+
+Topic 1
+1. Explain how work that is not completed on time will be picked up by other team members
+2. Went over all the work left to do and explained Akul's sprint plan and agreed on it.
+
+Topic 2
+1.Reviewed work done so far and improvements needed to be made
+2. confirmed who would be doing what tasks (refer to sprint 4 report)
+
+Topic 3
+1. Went over general scrum plan and confirmed what will be done and next meeting after "Skills week"
+
+ 
+
+### Item 1:Explained/show the backlog and tasks left to do
+### Item 2: Showed progress on total artefact work done so far.
+### Item 3: use feedback given to improve artefact 
+
+
+#### Any Other Business (AOB)
+* Make sure sprint 1 file has been added to GitHub and shared with team
+* Make sure all art work is uploaded as soon as possible to use on website
+* Upload the sprint 2 plan onto git hub and google shared drive for group access. 
+* talk to different group members top get the necessary work to progress in there area
+* have all work done leading to sprint 2 end to other team members for group marking and input for improvements.
+* Make sure that all relevant work was uploaded to git hub before Bata video/showcase deadline
+* update nav-bar to have the it listed as "Home, Contact us and About us
+* Complete backlog tasks 
+***
+
