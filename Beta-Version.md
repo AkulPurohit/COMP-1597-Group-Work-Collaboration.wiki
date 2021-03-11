@@ -11,7 +11,10 @@ files available under "Code" section of wiki
 
 ****
 **Beta Video Created by Nikhil**
-[Beta Video](https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/14#issuecomment-790962996)
+
+[Beta Video](https://github.com/AkulPurohit/COMP-1597-Group-Work-Collaboration/issues/15#issue-829452907)
+
+****
 
 
 
