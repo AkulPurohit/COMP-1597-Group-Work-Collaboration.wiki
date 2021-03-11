@@ -1,10 +1,10 @@
 # Scrum Reports/Sprints
 
 This page will include the four different sprint reports showing what each member of the group must do to participate in this piece of work.
-SPRINT 1
-SPRINT 2
-SPRINT 3
-SPRINT 4
+* SPRINT 1 (Week 2.1-2.2)
+* SPRINT 2 (Week 2.3-2.4)
+* SPRINT 3 (Week 2.5-2.6)
+* SPRINT 4 (Week 2.7-2.8)
 
 **************************************************************************
 
@@ -159,7 +159,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 *******************************
 
 # Sprint number: 3
-Dates: 12th – 26th February
+Dates: Week 2.5-2.6 (12th – 26th February)
 Scrum Master: [Kamran Hussain]
 
 **Tasks set for the Sprint (Sprint Backlog):**
