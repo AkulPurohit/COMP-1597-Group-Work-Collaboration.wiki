@@ -1,6 +1,6 @@
 # Scrum Reports/Sprints
 
-This page will include the four different sprint reports showing what each member of the group must do to participate in this piece of work.
+This page will include the four different sprint reports showing what each member of the group must do to participate in this piece of work. Each member of the group will receive different tasks they must complete, if incomplete must go in the backlog.
 * SPRINT 1 (Week 2.1-2.2)
 * SPRINT 2 (Week 2.3-2.4)
 * SPRINT 3 (Week 2.5-2.6)
