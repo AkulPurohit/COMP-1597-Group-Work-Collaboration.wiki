@@ -318,17 +318,16 @@ Developers – Ben and Akul
 ## What has been done
 
 
-**************************************************************************
-## Designer- Nikhil 
+**Designer- Nikhil** 
 * Have bata video completed 
 * Upload Beta video
 
 
-## Artist- Kamran
+**Artist- Kamran**
 
 
 
-## Developers – Ben and Akul 
+**Developers – Ben and Akul **
 * Work on / Finished the 3D game
 * Work on players for the 3D game 
 * Finished  work on 3D model of the pong game
