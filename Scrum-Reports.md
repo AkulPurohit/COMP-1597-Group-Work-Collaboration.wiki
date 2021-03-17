@@ -315,7 +315,7 @@ Developers – Ben and Akul
 
 
 
-## What has been done
+What **has** been done
 
 
 **Designer- Nikhil** 
