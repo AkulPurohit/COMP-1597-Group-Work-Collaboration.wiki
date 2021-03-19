@@ -236,7 +236,7 @@ Before approving or rejecting the Sprint backlog items as noted above, key outpu
 
 *******************************
 
-# Sprint number: 3
+# Sprint number: 4
 Dates: Week 2.5-2.6 (26th Feb - 12th March)
 Scrum Master: [Akul Purohit]
 
