@@ -17,3 +17,5 @@ Space eclipse - [Space eclipse](https://pixabay.com/illustrations/eclipse-sun-sp
 Keyframes - [Key frames](https://www.w3schools.com/cssref/css3_pr_animation-keyframes.asp)
 
 Animations - [Animations](https://www.w3schools.com/css/css3_animations.asp )
+
+Game hosting site: [Itch.io](https://itch.io/docs/general/about)
